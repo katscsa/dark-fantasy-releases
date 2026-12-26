@@ -3,17 +3,16 @@
   "launcher": {
     "version": 1,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.48817507fc0a.gz",
-    "packed_size": 3399212,
+    "url": "TheSleepingGodLauncher.exe.8822ea0f5163.gz",
+    "packed_size": 3399211,
     "size": 7949312,
-    "sha256": "48817507fc0a18f260d1f67ac33b7882cc8df4c3242ef796fa70ab327695eb22"
+    "sha256": "8822ea0f5163e9e923e7722717ee204440af9ec9f742044cb7600c014f00c9b1"
   },
-  "version": "0.4.0",
+  "version": "0.4.1",
   "notes": [
-    "The god's dimension: stay outside when the god convulses, and you are dragged before it",
-    "Break both hands, the ribs open, strike the heart. Three phases",
-    "Face the god: a new button in the menu that leads straight to the fight",
-    "New music for the fight"
+    "Our own hand-made font for titles and messages",
+    "The menu fits on the screen",
+    "The god's hands join its arms properly"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -26,10 +25,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.4659c9cc215e.gz",
-      "packed_size": 8895417,
-      "size": 9145432,
-      "sha256": "4659c9cc215e0018445a234e8d089ba9353ddac2e417e76193f0fa84ab868ecc"
+      "url": "TheSleepingGod.pck.25c769ee9258.gz",
+      "packed_size": 8916497,
+      "size": 9166976,
+      "sha256": "25c769ee925882fe23fec2deb5a8ac2a68a38fcce6e408ebeb0b298277b6df22"
     }
   ]
 }
