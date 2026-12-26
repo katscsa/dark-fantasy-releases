@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.552e1e92a640.gz",
-    "packed_size": 3849684,
+    "url": "TheSleepingGodLauncher.exe.56589926afbf.gz",
+    "packed_size": 3849671,
     "size": 8237056,
-    "sha256": "552e1e92a640942e975e3f839b082eb17af5b94a50471ffe574e0c4c6376c466"
+    "sha256": "56589926afbfef63d0cb8a20dd0660b886232d948415e128c6c0b0ec17cec456"
   },
-  "version": "0.12.1",
+  "version": "0.13.0",
   "notes": [
-    "Every room is now designed by hand. New rooms: the Black Altar curses a power of yours, the Grafting Table grows one for max health, and the Pit holds a hard fight for epic powers. 13 bonds: two powers that do more together. Darker words everywhere. Everyone needs this version to play together."
+    "Twelve subclasses, three for each class, all open from the start. Each has its own look, weapon and ability on F: the Butcher, Wolfskin and Blackguard, the Moth, Bloodletter and Oracle, the Reliquary, Penitent and Burden, the Rook, Widow and Gravekeeper. A new screen to choose them. Their new figures in the game follow soon. Everyone needs this version to play together."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.66180a304362.gz",
-      "packed_size": 31670768,
-      "size": 32792116,
-      "sha256": "66180a30436268e28bc93837400d5b1d0c8ab225aa62dd977d39ec4a4ea5b78f"
+      "url": "TheSleepingGod.pck.64805ebcaa6b.gz",
+      "packed_size": 33047906,
+      "size": 34177736,
+      "sha256": "64805ebcaa6b1b61be8222310ef511adde7a9d98de1b1b4c8f3f0a1b99b4332f"
     },
     {
       "name": "invite_link.dll",
