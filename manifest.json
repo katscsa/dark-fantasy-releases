@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.bbaea6829f1e.gz",
-    "packed_size": 3849678,
+    "url": "TheSleepingGodLauncher.exe.552e1e92a640.gz",
+    "packed_size": 3849684,
     "size": 8237056,
-    "sha256": "bbaea6829f1eaf729eb442afca0fddf7a2345fbe111685cbdedb09d08178b19a"
+    "sha256": "552e1e92a640942e975e3f839b082eb17af5b94a50471ffe574e0c4c6376c466"
   },
-  "version": "0.12.0",
+  "version": "0.12.1",
   "notes": [
-    "Every room is now designed by hand. New rooms: the Black Altar curses a power of yours, the Grafting Table grows one for max health, and the Pit holds a hard fight for epic powers. 13 bonds: two powers that do more together. Everyone needs this version to play together."
+    "Every room is now designed by hand. New rooms: the Black Altar curses a power of yours, the Grafting Table grows one for max health, and the Pit holds a hard fight for epic powers. 13 bonds: two powers that do more together. Darker words everywhere. Everyone needs this version to play together."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.9422cd3083bf.gz",
-      "packed_size": 31670805,
-      "size": 32792260,
-      "sha256": "9422cd3083bf16c61761c4c53100dfefda6caaa7188dbe1eabf486fbe0408e7e"
+      "url": "TheSleepingGod.pck.66180a304362.gz",
+      "packed_size": 31670768,
+      "size": 32792116,
+      "sha256": "66180a30436268e28bc93837400d5b1d0c8ab225aa62dd977d39ec4a4ea5b78f"
     },
     {
       "name": "invite_link.dll",
