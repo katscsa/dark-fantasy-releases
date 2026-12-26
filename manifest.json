@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.9121ee6f2f75.gz",
-    "packed_size": 3849678,
+    "url": "TheSleepingGodLauncher.exe.4a8e99f7e9fe.gz",
+    "packed_size": 3849679,
     "size": 8237056,
-    "sha256": "9121ee6f2f75f722691b62353d36fdbb9031f1c066c3c492351006d6c3961bbf"
+    "sha256": "4a8e99f7e9fe358bb52be397a3fdef5438423dccdb2a4c3d34b6192baa3de247"
   },
-  "version": "0.10.0",
+  "version": "0.11.0",
   "notes": [
-    "Powers are now chosen after the fight, with rarities and a limited number of skill slots (one more for each god you slay). New cards, tooltips and a page for what remains. Rooms are fuller, and ichor pools stand only in their own room. Any cleared room can be mended once for ichor. Slower levels. The Martyr has a new ward, the Tithe pulls itself along and calls dead hands. Click a class to start at once. Leaps no longer leave you stuck. Everyone needs this version to play together."
+    "A scene before every boss: the Spine Eater, the Broodmother, the Second Face and the Sleeping God. Hold Space, Escape or Enter to skip it; in a group it ends early once everyone has skipped. Settings, Picture: Boss scenes. Everyone needs this version to play together."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.2601885a9694.gz",
-      "packed_size": 27564895,
-      "size": 28577368,
-      "sha256": "2601885a9694e42800722c08e4992bc3faeb65dfefaaf7f95c5c4112fe5f30de"
+      "url": "TheSleepingGod.pck.81a21509313e.gz",
+      "packed_size": 31581910,
+      "size": 32622668,
+      "sha256": "81a21509313eec8a9057c235b2b4177192ca80e58290d57b9db93567941c6a26"
     },
     {
       "name": "invite_link.dll",
