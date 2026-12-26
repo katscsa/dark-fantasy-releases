@@ -1,17 +1,18 @@
 {
   "format": 1,
   "launcher": {
-    "version": 2,
+    "version": 3,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.8a089cf33142.gz",
-    "packed_size": 3196709,
-    "size": 7565824,
-    "sha256": "8a089cf331422c51732c53446ba5a58057406a578d6a3f5b717d3f1ed90c0de8"
+    "url": "TheSleepingGodLauncher.exe.2ecadbafc7cf.gz",
+    "packed_size": 3848035,
+    "size": 8230912,
+    "sha256": "2ecadbafc7cf40c1e4b3b3bf3a2a59c94cc01c7d21cc405d87a6d484661453e0"
   },
-  "version": "0.6.0",
+  "version": "0.7.0",
   "notes": [
-    "Every room is built at random, from 123 different bones, growths and living things",
-    "The Harrower now sings a dirge, and the crows come"
+    "New launcher, loading screen and main menu",
+    "Settings: sound, picture and your own keys",
+    "Do not look at it when you quit"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -24,10 +25,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.df5f756ad4dc.gz",
-      "packed_size": 15612311,
-      "size": 15965084,
-      "sha256": "df5f756ad4dc8c6edcc1caa0a774e49cdcd72726eed598553ea3f1dcb8206ec8"
+      "url": "TheSleepingGod.pck.4fbfecb07ab7.gz",
+      "packed_size": 18529902,
+      "size": 18891932,
+      "sha256": "4fbfecb07ab7b0a34fa1ecfd235d64d1e16ab0d9fee295e2152fb29459169271"
     }
   ]
 }
