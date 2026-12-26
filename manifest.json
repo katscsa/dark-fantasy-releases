@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.ceb9d3cf00ce.gz",
+    "url": "TheSleepingGodLauncher.exe.457e221bbdbc.gz",
     "packed_size": 3849679,
     "size": 8237056,
-    "sha256": "ceb9d3cf00cec9d3154c0e7153477bda3f9f5a3dbc4237617fae6209ee9b8bc4"
+    "sha256": "457e221bbdbc7dd4d5b17f48533ffcfa00920e3fae58a90c903b857eae3cceff"
   },
-  "version": "0.17.1",
+  "version": "0.18.0",
   "notes": [
-    "All thirty creatures have new bodies. A wrong click or a long wait breaks your combo, and you see it shatter under you. The list of combos can be hidden in Settings, Picture. The classes are closer in strength, more to come."
+    "Every class now has a rank that survives death. Clear rooms, kill the great ones, and ten ranks open its combos, its ability and more. What you did before counts. The road of ranks stands under the class choice."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.f2bcbc04b321.gz",
-      "packed_size": 35818239,
-      "size": 37027924,
-      "sha256": "f2bcbc04b32169164a41358cd08992461760c9d14a2eb52ffe0bb72691aca869"
+      "url": "TheSleepingGod.pck.c1e085f6988b.gz",
+      "packed_size": 35825208,
+      "size": 37036928,
+      "sha256": "c1e085f6988b18d20cf5fe1d297466550df60d575801476b71e4c3c37a60d974"
     },
     {
       "name": "invite_link.dll",
