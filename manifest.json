@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.73a54b3e40b6.gz",
-    "packed_size": 3849679,
+    "url": "TheSleepingGodLauncher.exe.01152d31bd9c.gz",
+    "packed_size": 3849681,
     "size": 8237056,
-    "sha256": "73a54b3e40b6cc84cef2aaf70bfb46b460c7e671f7528b15cc5150ddbe3b920a"
+    "sha256": "01152d31bd9cbb320db17952edc28a8cd12d59e5b6d3c46e247ae9008a2dc88c"
   },
-  "version": "0.16.0",
+  "version": "0.17.0",
   "notes": [
-    "Movements carry you less far. Dash, Blink, Leap, Rush and Surge are 25 to 40 percent shorter. After 500 trial runs Butcher and Oracle are stronger and Reliquary is a little weaker. The Pit is easier in the first place and harder in the last. Everyone needs this version to play together."
+    "You fight with your own hands now. Left click strikes, hold right click for a heavy blow, and mix them for combos: every subclass has four of its own, shown on screen. Step aside at the last moment and the world slows down. Fewer creatures, but stronger ones. New animations for the class abilities and movements."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.c98fb28cd9e7.gz",
-      "packed_size": 33705663,
-      "size": 34855640,
-      "sha256": "c98fb28cd9e7886972f62014c86c2ac2eb7240ece3fe177daf65d523381dfc21"
+      "url": "TheSleepingGod.pck.5f54f3933f26.gz",
+      "packed_size": 33222039,
+      "size": 34396556,
+      "sha256": "5f54f3933f2603f8f9433c7b5a4ee4ce1fbbe2d2de763665e077691eff482caf"
     },
     {
       "name": "invite_link.dll",
