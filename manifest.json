@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.33c044a37796.gz",
-    "packed_size": 3849677,
+    "url": "TheSleepingGodLauncher.exe.73a54b3e40b6.gz",
+    "packed_size": 3849679,
     "size": 8237056,
-    "sha256": "33c044a37796d2271320c1e6ba6e8b06f7d228b2f2d44a53a64dd60b7b941b57"
+    "sha256": "73a54b3e40b6cc84cef2aaf70bfb46b460c7e671f7528b15cc5150ddbe3b920a"
   },
-  "version": "0.15.0",
+  "version": "0.16.0",
   "notes": [
-    "Your own figure. All twelve subclasses now walk, run and fall with a look of their own. And a run no longer starts by itself: after your death, and after the god has fallen, the game asks whether you go on or back to the main menu. In a party everyone is asked, and the last one has half a minute. Everyone needs this version to play together."
+    "Movements carry you less far. Dash, Blink, Leap, Rush and Surge are 25 to 40 percent shorter. After 500 trial runs Butcher and Oracle are stronger and Reliquary is a little weaker. The Pit is easier in the first place and harder in the last. Everyone needs this version to play together."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.d936e6ea91f1.gz",
-      "packed_size": 33702988,
-      "size": 34853112,
-      "sha256": "d936e6ea91f1c7b22df1ea171ed8d3c49120e759ec5fb4d86571b361c3391e13"
+      "url": "TheSleepingGod.pck.c98fb28cd9e7.gz",
+      "packed_size": 33705663,
+      "size": 34855640,
+      "sha256": "c98fb28cd9e7886972f62014c86c2ac2eb7240ece3fe177daf65d523381dfc21"
     },
     {
       "name": "invite_link.dll",
