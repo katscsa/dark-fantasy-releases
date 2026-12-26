@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "launcher": {
+    "version": 1,
+    "name": "TheSleepingGodLauncher.exe",
+    "url": "TheSleepingGodLauncher.exe.735217a9df8c.gz",
+    "packed_size": 3399196,
+    "size": 7949312,
+    "sha256": "735217a9df8c5b9c3c52bda8ce238fddaabc49dde339e5c6416af347ca297911"
+  },
+  "version": "0.3.0",
+  "notes": [
+    "The camera no longer shakes",
+    "Every power shows the level it goes from and to",
+    "21 new powers, such as Hungry Maw, Corpse Bloom and Second Heart",
+    "Five fusions for weapons at level 5"
+  ],
+  "run": "TheSleepingGod.exe",
+  "files": [
+    {
+      "name": "TheSleepingGod.exe",
+      "url": "TheSleepingGod.exe.582330ed96d4.gz",
+      "packed_size": 37345133,
+      "size": 104544768,
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
+    },
+    {
+      "name": "TheSleepingGod.pck",
+      "url": "TheSleepingGod.pck.83c868192540.gz",
+      "packed_size": 1920072,
+      "size": 2090896,
+      "sha256": "83c868192540c9cdd3f8f87fd8bcf78d46f592be80610ebe19c9f851130c4272"
+    }
+  ]
+}
