@@ -3,15 +3,16 @@
   "launcher": {
     "version": 2,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.873b429cd8b5.gz",
-    "packed_size": 3196701,
+    "url": "TheSleepingGodLauncher.exe.f58f3ad71cb4.gz",
+    "packed_size": 3196710,
     "size": 7565824,
-    "sha256": "873b429cd8b560123689c057dae1ee63f1af7edf9fd2bac055b62c1cca2670b0"
+    "sha256": "f58f3ad71cb4e6db62394b2ebbb424af2ff60c17751ca11d44a475e4b1fce8b0"
   },
-  "version": "0.4.2",
+  "version": "0.5.0",
   "notes": [
-    "All text in the game and in the launcher now uses our own font",
-    "Larger small text, wider power cards"
+    "The way down: go from room to room, beat three minibosses and face the god at the end",
+    "Every class has a role and an ability on F: damage, tank, healer, support",
+    "Ichor fills the Awakening: gifts for everyone, but the god wakes. Mending earns graces that save a life"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -24,10 +25,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.fa1079843800.gz",
-      "packed_size": 8916872,
-      "size": 9167168,
-      "sha256": "fa1079843800e848d5f9b07c1570ff06e988e5c89e8486671d906ead675e5f47"
+      "url": "TheSleepingGod.pck.96754e51a855.gz",
+      "packed_size": 14320439,
+      "size": 14605628,
+      "sha256": "96754e51a855154361ba02c7819197c0f158f7a3de5dbcec2c8a9b527560758e"
     }
   ]
 }
