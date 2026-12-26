@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.56589926afbf.gz",
-    "packed_size": 3849671,
+    "url": "TheSleepingGodLauncher.exe.8e98fb7ee1c4.gz",
+    "packed_size": 3849675,
     "size": 8237056,
-    "sha256": "56589926afbfef63d0cb8a20dd0660b886232d948415e128c6c0b0ec17cec456"
+    "sha256": "8e98fb7ee1c4ca86cfd15247840f75a16f1d3c0bc15da3b5b988def3bdfcc437"
   },
-  "version": "0.13.0",
+  "version": "0.14.0",
   "notes": [
-    "Twelve subclasses, three for each class, all open from the start. Each has its own look, weapon and ability on F: the Butcher, Wolfskin and Blackguard, the Moth, Bloodletter and Oracle, the Reliquary, Penitent and Burden, the Rook, Widow and Gravekeeper. A new screen to choose them. Their new figures in the game follow soon. Everyone needs this version to play together."
+    "A pool of thirty creatures. Every kind has three breeds that fight in their own way, and every room belongs to one of twelve packs, four in each place. The more awake the god is, the more strays from other packs get in. Second Face has a new look: it weeps. The new looks of the thirty creatures and of your own figures follow soon. Everyone needs this version to play together."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.64805ebcaa6b.gz",
-      "packed_size": 33047906,
-      "size": 34177736,
-      "sha256": "64805ebcaa6b1b61be8222310ef511adde7a9d98de1b1b4c8f3f0a1b99b4332f"
+      "url": "TheSleepingGod.pck.353d09ddabac.gz",
+      "packed_size": 33136696,
+      "size": 34271652,
+      "sha256": "353d09ddabaca9731415cea63f920fea3485f8fb6a239e798d4bb99077db007b"
     },
     {
       "name": "invite_link.dll",
