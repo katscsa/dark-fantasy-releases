@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.d71262f2123b.gz",
-    "packed_size": 3849681,
+    "url": "TheSleepingGodLauncher.exe.7353d6df6691.gz",
+    "packed_size": 3849677,
     "size": 8237056,
-    "sha256": "d71262f2123b13ed41fdff4c08cc905026518fbf5700bca2505f03b5a6d5dc03"
+    "sha256": "7353d6df6691e302f268dad8eb59f59938f6e36f09c5680e02bafc78b386c770"
   },
-  "version": "0.9.2",
+  "version": "0.9.3",
   "notes": [
-    "Enemy attacks are dark blood red with a core of bone. New, deeper sounds for everything, and the Tithe, the Caller and every shot have a voice. Every room follows one theme and is less crowded, and many pieces are redrawn. Nobody walks on the spot any more. The game starts in fullscreen (F11 changes it) and has a cursor of its own. Everybody who plays together needs this version."
+    "A cleared room sounds soft and deep now. Roars and screams are quieter, and many sounds at once no longer pile up. Plays together with 0.9.2."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.1a2e421703e2.gz",
-      "packed_size": 24310593,
-      "size": 25275924,
-      "sha256": "1a2e421703e2643c5e2926ad62961114e9c6b94739c19917b51db0ea9a9e8b23"
+      "url": "TheSleepingGod.pck.4be05410a95b.gz",
+      "packed_size": 24293307,
+      "size": 25280676,
+      "sha256": "4be05410a95b7f8ff09b6f735f8ef342a33d9e9d82b5f1cc0311bde842962f81"
     },
     {
       "name": "invite_link.dll",
