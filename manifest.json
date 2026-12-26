@@ -1,18 +1,17 @@
 {
   "format": 1,
   "launcher": {
-    "version": 1,
+    "version": 2,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.8822ea0f5163.gz",
-    "packed_size": 3399211,
-    "size": 7949312,
-    "sha256": "8822ea0f5163e9e923e7722717ee204440af9ec9f742044cb7600c014f00c9b1"
+    "url": "TheSleepingGodLauncher.exe.873b429cd8b5.gz",
+    "packed_size": 3196701,
+    "size": 7565824,
+    "sha256": "873b429cd8b560123689c057dae1ee63f1af7edf9fd2bac055b62c1cca2670b0"
   },
-  "version": "0.4.1",
+  "version": "0.4.2",
   "notes": [
-    "Our own hand-made font for titles and messages",
-    "The menu fits on the screen",
-    "The god's hands join its arms properly"
+    "All text in the game and in the launcher now uses our own font",
+    "Larger small text, wider power cards"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -25,10 +24,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.25c769ee9258.gz",
-      "packed_size": 8916497,
-      "size": 9166976,
-      "sha256": "25c769ee925882fe23fec2deb5a8ac2a68a38fcce6e408ebeb0b298277b6df22"
+      "url": "TheSleepingGod.pck.fa1079843800.gz",
+      "packed_size": 8916872,
+      "size": 9167168,
+      "sha256": "fa1079843800e848d5f9b07c1570ff06e988e5c89e8486671d906ead675e5f47"
     }
   ]
 }
