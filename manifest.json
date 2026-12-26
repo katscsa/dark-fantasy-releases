@@ -3,16 +3,14 @@
   "launcher": {
     "version": 2,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.f58f3ad71cb4.gz",
-    "packed_size": 3196710,
+    "url": "TheSleepingGodLauncher.exe.9935b789571b.gz",
+    "packed_size": 3196701,
     "size": 7565824,
-    "sha256": "f58f3ad71cb4e6db62394b2ebbb424af2ff60c17751ca11d44a475e4b1fce8b0"
+    "sha256": "9935b789571b683cb0d346b418d9d164638c513a347668bec15355c89c0aa5fd"
   },
-  "version": "0.5.0",
+  "version": "0.5.1",
   "notes": [
-    "The way down: go from room to room, beat three minibosses and face the god at the end",
-    "Every class has a role and an ability on F: damage, tank, healer, support",
-    "Ichor fills the Awakening: gifts for everyone, but the god wakes. Mending earns graces that save a life"
+    "Every room is now built at random. No two runs look the same"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -25,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.96754e51a855.gz",
-      "packed_size": 14320439,
-      "size": 14605628,
-      "sha256": "96754e51a855154361ba02c7819197c0f158f7a3de5dbcec2c8a9b527560758e"
+      "url": "TheSleepingGod.pck.893e70243b35.gz",
+      "packed_size": 14326420,
+      "size": 14609024,
+      "sha256": "893e70243b351a3fa2f8dc0a0ab70fff93eb30ea921930fa400b49a76cf728e5"
     }
   ]
 }
