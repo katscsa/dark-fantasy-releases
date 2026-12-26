@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.0bce08cdc211.gz",
+    "url": "TheSleepingGodLauncher.exe.5d24ccdc421e.gz",
     "packed_size": 3849681,
     "size": 8237056,
-    "sha256": "0bce08cdc2110a489f0904e3dc1770787e0a05721d784c2ff749b0e57155c36c"
+    "sha256": "5d24ccdc421e8349635722d3e797b1ad6d6a0d9258fec428142007f005e3a6fb"
   },
-  "version": "0.9.0",
+  "version": "0.9.1",
   "notes": [
-    "Six stronger creatures: most of them shoot, and every enemy shot now glows cold blue. Taking ichor raises the danger, and every fifth taking brings the Tithe. Mending lowers the danger again. After a convulsion the Caller fills rooms until you kill it. It is marked on the map. The god grows with your danger and with every win, and learns new attacks. Press Tab to see all your powers and what they do. New light, shadows and effects. Invite codes are only six characters now."
+    "Rooms grow more naturally: bones and flesh stand in clusters along the walls, and the middle is free for the fight. Creatures walk around bones instead of getting stuck behind them."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.00e2915249fe.gz",
-      "packed_size": 22897470,
-      "size": 23346740,
-      "sha256": "00e2915249fe1d4182c67fa0f2b6503781b8dbcd0c8739f19fa18d1e8c78007a"
+      "url": "TheSleepingGod.pck.3f9e76e3e9cb.gz",
+      "packed_size": 23159409,
+      "size": 23624740,
+      "sha256": "3f9e76e3e9cb95318a757f52862e9a2a4a016c6694d4f8242d57677c896f0461"
     },
     {
       "name": "invite_link.dll",
