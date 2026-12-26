@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.4a8e99f7e9fe.gz",
-    "packed_size": 3849679,
+    "url": "TheSleepingGodLauncher.exe.f008dfc0fb74.gz",
+    "packed_size": 3849669,
     "size": 8237056,
-    "sha256": "4a8e99f7e9fe358bb52be397a3fdef5438423dccdb2a4c3d34b6192baa3de247"
+    "sha256": "f008dfc0fb74b675de38b83950c2a1023e73b6da1b801a5cdc5e3bb88032db12"
   },
-  "version": "0.11.0",
+  "version": "0.11.1",
   "notes": [
-    "A scene before every boss: the Spine Eater, the Broodmother, the Second Face and the Sleeping God. Hold Space, Escape or Enter to skip it; in a group it ends early once everyone has skipped. Settings, Picture: Boss scenes. Everyone needs this version to play together."
+    "The Martyr's ward now catches shots: each of its twelve plates stops one and breaks. New lines under the boss names. Everyone needs this version to play together."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.81a21509313e.gz",
-      "packed_size": 31581910,
-      "size": 32622668,
-      "sha256": "81a21509313eec8a9057c235b2b4177192ca80e58290d57b9db93567941c6a26"
+      "url": "TheSleepingGod.pck.dc52f2ce646d.gz",
+      "packed_size": 31277346,
+      "size": 32331312,
+      "sha256": "dc52f2ce646d34a606c67ef5b7442a0e29ca0e38c0c34c92e5e79078a235f88e"
     },
     {
       "name": "invite_link.dll",
