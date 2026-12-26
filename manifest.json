@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.01152d31bd9c.gz",
-    "packed_size": 3849681,
+    "url": "TheSleepingGodLauncher.exe.ceb9d3cf00ce.gz",
+    "packed_size": 3849679,
     "size": 8237056,
-    "sha256": "01152d31bd9cbb320db17952edc28a8cd12d59e5b6d3c46e247ae9008a2dc88c"
+    "sha256": "ceb9d3cf00cec9d3154c0e7153477bda3f9f5a3dbc4237617fae6209ee9b8bc4"
   },
-  "version": "0.17.0",
+  "version": "0.17.1",
   "notes": [
-    "You fight with your own hands now. Left click strikes, hold right click for a heavy blow, and mix them for combos: every subclass has four of its own, shown on screen. Step aside at the last moment and the world slows down. Fewer creatures, but stronger ones. New animations for the class abilities and movements."
+    "All thirty creatures have new bodies. A wrong click or a long wait breaks your combo, and you see it shatter under you. The list of combos can be hidden in Settings, Picture. The classes are closer in strength, more to come."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.5f54f3933f26.gz",
-      "packed_size": 33222039,
-      "size": 34396556,
-      "sha256": "5f54f3933f2603f8f9433c7b5a4ee4ce1fbbe2d2de763665e077691eff482caf"
+      "url": "TheSleepingGod.pck.f2bcbc04b321.gz",
+      "packed_size": 35818239,
+      "size": 37027924,
+      "sha256": "f2bcbc04b32169164a41358cd08992461760c9d14a2eb52ffe0bb72691aca869"
     },
     {
       "name": "invite_link.dll",
