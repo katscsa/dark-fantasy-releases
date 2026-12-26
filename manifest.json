@@ -3,17 +3,17 @@
   "launcher": {
     "version": 1,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.735217a9df8c.gz",
-    "packed_size": 3399196,
+    "url": "TheSleepingGodLauncher.exe.48817507fc0a.gz",
+    "packed_size": 3399212,
     "size": 7949312,
-    "sha256": "735217a9df8c5b9c3c52bda8ce238fddaabc49dde339e5c6416af347ca297911"
+    "sha256": "48817507fc0a18f260d1f67ac33b7882cc8df4c3242ef796fa70ab327695eb22"
   },
-  "version": "0.3.0",
+  "version": "0.4.0",
   "notes": [
-    "The camera no longer shakes",
-    "Every power shows the level it goes from and to",
-    "21 new powers, such as Hungry Maw, Corpse Bloom and Second Heart",
-    "Five fusions for weapons at level 5"
+    "The god's dimension: stay outside when the god convulses, and you are dragged before it",
+    "Break both hands, the ribs open, strike the heart. Three phases",
+    "Face the god: a new button in the menu that leads straight to the fight",
+    "New music for the fight"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -26,10 +26,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.83c868192540.gz",
-      "packed_size": 1920072,
-      "size": 2090896,
-      "sha256": "83c868192540c9cdd3f8f87fd8bcf78d46f592be80610ebe19c9f851130c4272"
+      "url": "TheSleepingGod.pck.4659c9cc215e.gz",
+      "packed_size": 8895417,
+      "size": 9145432,
+      "sha256": "4659c9cc215e0018445a234e8d089ba9353ddac2e417e76193f0fa84ab868ecc"
     }
   ]
 }
