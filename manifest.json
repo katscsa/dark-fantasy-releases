@@ -3,18 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.c5bdcb60e679.gz",
-    "packed_size": 3849682,
+    "url": "TheSleepingGodLauncher.exe.d3485fccc352.gz",
+    "packed_size": 3849678,
     "size": 8237056,
-    "sha256": "c5bdcb60e67952628eae0e3eee32e28075246a3e28dc83aa15d4d7a771a560a7"
+    "sha256": "d3485fccc352c5863fb6e2b2c2fb62355afd1a3170167c903d3939a42826a4bf"
   },
-  "version": "0.8.0",
+  "version": "0.8.1",
   "notes": [
-    "Doors are now living throats that carry you into the next room",
-    "New class names: Ravager, Martyr, Vesper and Mourner",
-    "Play with friends anywhere: host, copy the invite code, send it",
-    "Harder in a group, and mending now makes you tougher",
-    "Escape pauses the game"
+    "Texts are no longer cut off. The Awakening vessel says plainly what each mark brings."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -27,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.25815d934e56.gz",
-      "packed_size": 18613758,
-      "size": 18983988,
-      "sha256": "25815d934e56d8fa09f41d53bc8eced833796715827c92da974c6f4e6c1bbe39"
+      "url": "TheSleepingGod.pck.d76c69a069d6.gz",
+      "packed_size": 18614544,
+      "size": 18984820,
+      "sha256": "d76c69a069d671fbddaace709fee8c78ba9e3344d5754891086f68478b4794bf"
     },
     {
       "name": "invite_link.dll",
