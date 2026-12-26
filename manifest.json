@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.d3485fccc352.gz",
-    "packed_size": 3849678,
+    "url": "TheSleepingGodLauncher.exe.0bce08cdc211.gz",
+    "packed_size": 3849681,
     "size": 8237056,
-    "sha256": "d3485fccc352c5863fb6e2b2c2fb62355afd1a3170167c903d3939a42826a4bf"
+    "sha256": "0bce08cdc2110a489f0904e3dc1770787e0a05721d784c2ff749b0e57155c36c"
   },
-  "version": "0.8.1",
+  "version": "0.9.0",
   "notes": [
-    "Texts are no longer cut off. The Awakening vessel says plainly what each mark brings."
+    "Six stronger creatures: most of them shoot, and every enemy shot now glows cold blue. Taking ichor raises the danger, and every fifth taking brings the Tithe. Mending lowers the danger again. After a convulsion the Caller fills rooms until you kill it. It is marked on the map. The god grows with your danger and with every win, and learns new attacks. Press Tab to see all your powers and what they do. New light, shadows and effects. Invite codes are only six characters now."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,17 +23,17 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.d76c69a069d6.gz",
-      "packed_size": 18614544,
-      "size": 18984820,
-      "sha256": "d76c69a069d671fbddaace709fee8c78ba9e3344d5754891086f68478b4794bf"
+      "url": "TheSleepingGod.pck.00e2915249fe.gz",
+      "packed_size": 22897470,
+      "size": 23346740,
+      "sha256": "00e2915249fe1d4182c67fa0f2b6503781b8dbcd0c8739f19fa18d1e8c78007a"
     },
     {
       "name": "invite_link.dll",
-      "url": "invite_link.dll.32ad1b461675.gz",
-      "packed_size": 5550035,
-      "size": 13478400,
-      "sha256": "32ad1b461675676e665681c846c68a7db1f5d273aa058b70aabe6e9e987c44f6"
+      "url": "invite_link.dll.b3289c061c39.gz",
+      "packed_size": 5581874,
+      "size": 13548032,
+      "sha256": "b3289c061c3927213a218607656b6292f2329ffb4c2237838d77ffd9add91e59"
     }
   ]
 }
