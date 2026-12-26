@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.8e98fb7ee1c4.gz",
-    "packed_size": 3849675,
+    "url": "TheSleepingGodLauncher.exe.33c044a37796.gz",
+    "packed_size": 3849677,
     "size": 8237056,
-    "sha256": "8e98fb7ee1c4ca86cfd15247840f75a16f1d3c0bc15da3b5b988def3bdfcc437"
+    "sha256": "33c044a37796d2271320c1e6ba6e8b06f7d228b2f2d44a53a64dd60b7b941b57"
   },
-  "version": "0.14.0",
+  "version": "0.15.0",
   "notes": [
-    "A pool of thirty creatures. Every kind has three breeds that fight in their own way, and every room belongs to one of twelve packs, four in each place. The more awake the god is, the more strays from other packs get in. Second Face has a new look: it weeps. The new looks of the thirty creatures and of your own figures follow soon. Everyone needs this version to play together."
+    "Your own figure. All twelve subclasses now walk, run and fall with a look of their own. And a run no longer starts by itself: after your death, and after the god has fallen, the game asks whether you go on or back to the main menu. In a party everyone is asked, and the last one has half a minute. Everyone needs this version to play together."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.353d09ddabac.gz",
-      "packed_size": 33136696,
-      "size": 34271652,
-      "sha256": "353d09ddabaca9731415cea63f920fea3485f8fb6a239e798d4bb99077db007b"
+      "url": "TheSleepingGod.pck.d936e6ea91f1.gz",
+      "packed_size": 33702988,
+      "size": 34853112,
+      "sha256": "d936e6ea91f1c7b22df1ea171ed8d3c49120e759ec5fb4d86571b361c3391e13"
     },
     {
       "name": "invite_link.dll",
