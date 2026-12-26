@@ -1,12 +1,12 @@
 {
   "format": 1,
   "launcher": {
-    "version": 3,
+    "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.2ecadbafc7cf.gz",
-    "packed_size": 3848035,
-    "size": 8230912,
-    "sha256": "2ecadbafc7cf40c1e4b3b3bf3a2a59c94cc01c7d21cc405d87a6d484661453e0"
+    "url": "TheSleepingGodLauncher.exe.018a4fc9cb3f.gz",
+    "packed_size": 3849677,
+    "size": 8237056,
+    "sha256": "018a4fc9cb3ffbd629860e811a09b8aeb5a7430500f85b3475b843994f4eee52"
   },
   "version": "0.7.0",
   "notes": [
