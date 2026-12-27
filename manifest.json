@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.a4915538d437.gz",
-    "packed_size": 3849820,
+    "url": "TheSleepingGodLauncher.exe.394417f5b68e.gz",
+    "packed_size": 3849818,
     "size": 8237056,
-    "sha256": "a4915538d4373e57ca616a3b9bdd7ba35d887c012abf6feaaac307b8ee072055"
+    "sha256": "394417f5b68ea4762ca5eaf6b839356a92718d29da00ca3d83ebddcc3f092b9b"
   },
-  "version": "0.20.0",
+  "version": "0.20.1",
   "notes": [
-    "New flesh: every one of the twelve classes has a new figure and a new portrait"
+    "The Gravekeeper has a new head"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.cb8e6db1fd3a.gz",
-      "packed_size": 57069869,
-      "size": 58360616,
-      "sha256": "cb8e6db1fd3a5d68764e00e985ab0059a7a619eedf0d7fa03d6ba06b8e0ac1cf"
+      "url": "TheSleepingGod.pck.2a2e989533fd.gz",
+      "packed_size": 57072432,
+      "size": 58362552,
+      "sha256": "2a2e989533fd9ba193f7d1891a7db5dcdc8ed9c4602a937493d0b951b3bc31e9"
     },
     {
       "name": "invite_link.dll",
