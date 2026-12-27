@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.41c82565549c.gz",
+    "url": "TheSleepingGodLauncher.exe.a4915538d437.gz",
     "packed_size": 3849820,
     "size": 8237056,
-    "sha256": "41c82565549c4169ef536f6fa989f591e98bb9e289421c6d918b5df692c6fba3"
+    "sha256": "a4915538d4373e57ca616a3b9bdd7ba35d887c012abf6feaaac307b8ee072055"
   },
-  "version": "0.19.2",
+  "version": "0.20.0",
   "notes": [
-    "Butcher and Blackguard endure more. With 0.19.1: safer saves, a god that stays dead, pulls that bring them to your feet, no creature lost behind the bones"
+    "New flesh: every one of the twelve classes has a new figure and a new portrait"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.3869af592bc3.gz",
-      "packed_size": 57224443,
-      "size": 58513960,
-      "sha256": "3869af592bc337050c148470f6d3a78afb03673998a3b5af96c379dc79ad6d27"
+      "url": "TheSleepingGod.pck.cb8e6db1fd3a.gz",
+      "packed_size": 57069869,
+      "size": 58360616,
+      "sha256": "cb8e6db1fd3a5d68764e00e985ab0059a7a619eedf0d7fa03d6ba06b8e0ac1cf"
     },
     {
       "name": "invite_link.dll",
