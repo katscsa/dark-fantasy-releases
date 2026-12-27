@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.bf9cbae6648c.gz",
-    "packed_size": 3849818,
+    "url": "TheSleepingGodLauncher.exe.d4083e6394f2.gz",
+    "packed_size": 3849820,
     "size": 8237056,
-    "sha256": "bf9cbae6648c5ba56597b9832c01a2fdedb74c3452bf526fc2345ef2addef782"
+    "sha256": "d4083e6394f27f6e746913da8c8b3dfee824ee1f516b560ca55e0e1d4aa0f75f"
   },
-  "version": "0.21.0",
+  "version": "0.22.0",
   "notes": [
-    "Whispers. When you play together, it speaks to one of you in a dream. Take from a friend, give for a friend, or wake the others. Before the god, decide together who is given to the dream. Can be switched off beside Host"
+    "The story before the menu. It plays once, holding Space skips it, and Settings, Picture can bring it back"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.b2175eeb93b2.gz",
-      "packed_size": 58098132,
-      "size": 59410400,
-      "sha256": "b2175eeb93b2fbb5f1c60bb4fc7c3fa0ea05fafe9c003db10263fa34a17212b7"
+      "url": "TheSleepingGod.pck.9b9e1fa90425.gz",
+      "packed_size": 61312060,
+      "size": 62653824,
+      "sha256": "9b9e1fa9042569c589bec49b31f58ccd308a36d6e49ae2f0a5a7cb7e43e1c4b3"
     },
     {
       "name": "invite_link.dll",
