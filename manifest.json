@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.d4083e6394f2.gz",
-    "packed_size": 3849820,
+    "url": "TheSleepingGodLauncher.exe.3b92b9102a66.gz",
+    "packed_size": 3849819,
     "size": 8237056,
-    "sha256": "d4083e6394f27f6e746913da8c8b3dfee824ee1f516b560ca55e0e1d4aa0f75f"
+    "sha256": "3b92b9102a66a7d9848c60b6ffb6d31940ff4b9fded6ffc413227653b4fe426d"
   },
-  "version": "0.22.0",
+  "version": "0.23.0",
   "notes": [
-    "The story before the menu. It plays once, holding Space skips it, and Settings, Picture can bring it back"
+    "Smoother fights in crowded rooms, a Credits page, two Tithes drawn anew, bosses weaken when a friend leaves"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.9b9e1fa90425.gz",
-      "packed_size": 61312060,
-      "size": 62653824,
-      "sha256": "9b9e1fa9042569c589bec49b31f58ccd308a36d6e49ae2f0a5a7cb7e43e1c4b3"
+      "url": "TheSleepingGod.pck.ecbb5b7a5658.gz",
+      "packed_size": 61380298,
+      "size": 62972096,
+      "sha256": "ecbb5b7a56586befaf57820933e0eae161bc7f5ce4159ab1ce72dcd65a883877"
     },
     {
       "name": "invite_link.dll",
@@ -34,6 +34,13 @@
       "packed_size": 5581874,
       "size": 13548032,
       "sha256": "b3289c061c3927213a218607656b6292f2329ffb4c2237838d77ffd9add91e59"
+    },
+    {
+      "name": "LICENCES.txt",
+      "url": "LICENCES.txt.dfeaad73dd36.gz",
+      "packed_size": 52892,
+      "size": 358879,
+      "sha256": "dfeaad73dd368ca0b8b0ed56a448073e42ff82066c322f65b54ddb6afb7392de"
     }
   ]
 }
