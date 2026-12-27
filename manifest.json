@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.457e221bbdbc.gz",
-    "packed_size": 3849679,
+    "url": "TheSleepingGodLauncher.exe.956905e5553c.gz",
+    "packed_size": 3849817,
     "size": 8237056,
-    "sha256": "457e221bbdbc7dd4d5b17f48533ffcfa00920e3fae58a90c903b857eae3cceff"
+    "sha256": "956905e5553c801e6dd30f7d8bc6472848f75474af7eb32e9a010ca1892cf834"
   },
-  "version": "0.18.0",
+  "version": "0.19.0",
   "notes": [
-    "Every class now has a rank that survives death. Clear rooms, kill the great ones, and ten ranks open its combos, its ability and more. What you did before counts. The road of ranks stands under the class choice."
+    "Your four combos now have keys of their own, 1 to 4. The mouse keeps the light and the heavy blow. Every blow of every class has its own picture. The Spine Eater, the Broodmother, the Tithe and the Caller come in three shapes each, one per run. The Blackguard strikes faster, the classes are closer in strength, and groups face a fairer horde."
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.c1e085f6988b.gz",
-      "packed_size": 35825208,
-      "size": 37036928,
-      "sha256": "c1e085f6988b18d20cf5fe1d297466550df60d575801476b71e4c3c37a60d974"
+      "url": "TheSleepingGod.pck.1859c7534cb4.gz",
+      "packed_size": 57219817,
+      "size": 58509768,
+      "sha256": "1859c7534cb4ecb9f1915ca70380c07f6ad6bfcec58b23a44a48caf907019827"
     },
     {
       "name": "invite_link.dll",
