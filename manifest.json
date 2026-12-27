@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.394417f5b68e.gz",
+    "url": "TheSleepingGodLauncher.exe.bf9cbae6648c.gz",
     "packed_size": 3849818,
     "size": 8237056,
-    "sha256": "394417f5b68ea4762ca5eaf6b839356a92718d29da00ca3d83ebddcc3f092b9b"
+    "sha256": "bf9cbae6648c5ba56597b9832c01a2fdedb74c3452bf526fc2345ef2addef782"
   },
-  "version": "0.20.1",
+  "version": "0.21.0",
   "notes": [
-    "The Gravekeeper has a new head"
+    "Whispers. When you play together, it speaks to one of you in a dream. Take from a friend, give for a friend, or wake the others. Before the god, decide together who is given to the dream. Can be switched off beside Host"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.2a2e989533fd.gz",
-      "packed_size": 57072432,
-      "size": 58362552,
-      "sha256": "2a2e989533fd9ba193f7d1891a7db5dcdc8ed9c4602a937493d0b951b3bc31e9"
+      "url": "TheSleepingGod.pck.b2175eeb93b2.gz",
+      "packed_size": 58098132,
+      "size": 59410400,
+      "sha256": "b2175eeb93b2fbb5f1c60bb4fc7c3fa0ea05fafe9c003db10263fa34a17212b7"
     },
     {
       "name": "invite_link.dll",
