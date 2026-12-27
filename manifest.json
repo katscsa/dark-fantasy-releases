@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.3b92b9102a66.gz",
+    "url": "TheSleepingGodLauncher.exe.d8247b2421ef.gz",
     "packed_size": 3849819,
     "size": 8237056,
-    "sha256": "3b92b9102a66a7d9848c60b6ffb6d31940ff4b9fded6ffc413227653b4fe426d"
+    "sha256": "d8247b2421ef4bb0aec48d0a17fd2c61619648c9d3f65a21ec49929f3092fb9f"
   },
-  "version": "0.23.0",
+  "version": "0.24.0",
   "notes": [
-    "Smoother fights in crowded rooms, a Credits page, two Tithes drawn anew, bosses weaken when a friend leaves"
+    "Rooms that hold their breath, mouths that only one of you can see, and a friend who is not one"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.ecbb5b7a5658.gz",
-      "packed_size": 61380298,
-      "size": 62972096,
-      "sha256": "ecbb5b7a56586befaf57820933e0eae161bc7f5ce4159ab1ce72dcd65a883877"
+      "url": "TheSleepingGod.pck.7318924358eb.gz",
+      "packed_size": 61418682,
+      "size": 63011624,
+      "sha256": "7318924358eb50018dd9237d984c36d9f225b00a4ce889b896185e0cf77744d8"
     },
     {
       "name": "invite_link.dll",
