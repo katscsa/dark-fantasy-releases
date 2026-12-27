@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.d8247b2421ef.gz",
+    "url": "TheSleepingGodLauncher.exe.01159884ab6c.gz",
     "packed_size": 3849819,
     "size": 8237056,
-    "sha256": "d8247b2421ef4bb0aec48d0a17fd2c61619648c9d3f65a21ec49929f3092fb9f"
+    "sha256": "01159884ab6c1dff27aa8891580c858c20bddf76302be54de60c1debfb36be0a"
   },
-  "version": "0.24.0",
+  "version": "0.25.0",
   "notes": [
-    "Rooms that hold their breath, mouths that only one of you can see, and a friend who is not one"
+    "Yesterday: where you died, something of you still lies. Beat it and take back what you lost"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.7318924358eb.gz",
-      "packed_size": 61418682,
-      "size": 63011624,
-      "sha256": "7318924358eb50018dd9237d984c36d9f225b00a4ce889b896185e0cf77744d8"
+      "url": "TheSleepingGod.pck.075fdebe958f.gz",
+      "packed_size": 61428205,
+      "size": 63027468,
+      "sha256": "075fdebe958f9fa090fb5f7b457ae7d104caf5cbee69249e328ca8c9d838f846"
     },
     {
       "name": "invite_link.dll",
