@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.01159884ab6c.gz",
-    "packed_size": 3849819,
+    "url": "TheSleepingGodLauncher.exe.bfaced4d96a6.gz",
+    "packed_size": 3849813,
     "size": 8237056,
-    "sha256": "01159884ab6c1dff27aa8891580c858c20bddf76302be54de60c1debfb36be0a"
+    "sha256": "bfaced4d96a6feb92023a57ed6262588c34efac3ff969e09d48b7a409fd77cba"
   },
-  "version": "0.25.0",
+  "version": "0.25.1",
   "notes": [
-    "Yesterday: where you died, something of you still lies. Beat it and take back what you lost"
+    "The Splitjaw has a new head"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.075fdebe958f.gz",
-      "packed_size": 61428205,
-      "size": 63027468,
-      "sha256": "075fdebe958f9fa090fb5f7b457ae7d104caf5cbee69249e328ca8c9d838f846"
+      "url": "TheSleepingGod.pck.63c7907adced.gz",
+      "packed_size": 61423726,
+      "size": 63021196,
+      "sha256": "63c7907adced1cf235bdb2d8daf0bd2c75cb0cbf0187b265a77bdc0e9be8b1ac"
     },
     {
       "name": "invite_link.dll",
