@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.956905e5553c.gz",
-    "packed_size": 3849817,
+    "url": "TheSleepingGodLauncher.exe.9627f4cc2439.gz",
+    "packed_size": 3849818,
     "size": 8237056,
-    "sha256": "956905e5553c801e6dd30f7d8bc6472848f75474af7eb32e9a010ca1892cf834"
+    "sha256": "9627f4cc243996ae11434e984c3e30f799ac5e4cf3174825fdbfddf6e4529325"
   },
-  "version": "0.19.0",
+  "version": "0.19.1",
   "notes": [
-    "Your four combos now have keys of their own, 1 to 4. The mouse keeps the light and the heavy blow. Every blow of every class has its own picture. The Spine Eater, the Broodmother, the Tithe and the Caller come in three shapes each, one per run. The Blackguard strikes faster, the classes are closer in strength, and groups face a fairer horde."
+    "What five testers found: safer saves, a god that stays dead, pulls that bring them to your feet, no creature lost behind the bones, combo keys you can swap freely, a hundred small wounds closed"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.1859c7534cb4.gz",
-      "packed_size": 57219817,
-      "size": 58509768,
-      "sha256": "1859c7534cb4ecb9f1915ca70380c07f6ad6bfcec58b23a44a48caf907019827"
+      "url": "TheSleepingGod.pck.1748f3d711ea.gz",
+      "packed_size": 57224439,
+      "size": 58513960,
+      "sha256": "1748f3d711eaa031da4fd9bfc45dc8e8c730e4638f853bdae0e02d63a713d4d5"
     },
     {
       "name": "invite_link.dll",
