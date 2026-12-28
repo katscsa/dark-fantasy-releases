@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.bfaced4d96a6.gz",
-    "packed_size": 3849813,
+    "url": "TheSleepingGodLauncher.exe.baa07fa73498.gz",
+    "packed_size": 3849816,
     "size": 8237056,
-    "sha256": "bfaced4d96a6feb92023a57ed6262588c34efac3ff969e09d48b7a409fd77cba"
+    "sha256": "baa07fa734989bee8ab5b3188baddc1c426aefcbef814c598d3bb07b6968bebf"
   },
-  "version": "0.25.1",
+  "version": "0.25.2",
   "notes": [
-    "The Splitjaw has a new head"
+    "New hands for all twelve"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.63c7907adced.gz",
-      "packed_size": 61423726,
-      "size": 63021196,
-      "sha256": "63c7907adced1cf235bdb2d8daf0bd2c75cb0cbf0187b265a77bdc0e9be8b1ac"
+      "url": "TheSleepingGod.pck.1beb4eee363d.gz",
+      "packed_size": 61441133,
+      "size": 63038684,
+      "sha256": "1beb4eee363dca3853f8506d3a627fb3cf257e20463fd674fdaae12650979087"
     },
     {
       "name": "invite_link.dll",
