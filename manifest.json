@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.ab4839199dce.gz",
+    "url": "TheSleepingGodLauncher.exe.296240c7b610.gz",
     "packed_size": 3849818,
     "size": 8237056,
-    "sha256": "ab4839199dce5a3b09c560ca3c801311e552c0ab454cc8266de645285ce68379"
+    "sha256": "296240c7b610b254d2cc0b5360de6a501bc9140dbe14dc1cc6b3ed310397e7b0"
   },
-  "version": "0.26.0",
+  "version": "0.27.0",
   "notes": [
-    "First lessons for new players, far less video memory, the Spine Eater pays only once"
+    "Every character has two attacks and a fusion of its own, and new sounds and music"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.481c7e89fb04.gz",
-      "packed_size": 54876953,
-      "size": 56459972,
-      "sha256": "481c7e89fb045b88b8343db672efe8d02a72eb1b17427212e1a5791fd261bad4"
+      "url": "TheSleepingGod.pck.f0a1de52e4fb.gz",
+      "packed_size": 66137149,
+      "size": 67843152,
+      "sha256": "f0a1de52e4fb34c175cb7e62127d222d275de1a5fede4496e9dc0e53ccf6dec8"
     },
     {
       "name": "invite_link.dll",
@@ -37,10 +37,10 @@
     },
     {
       "name": "LICENCES.txt",
-      "url": "LICENCES.txt.dfeaad73dd36.gz",
-      "packed_size": 52892,
-      "size": 358879,
-      "sha256": "dfeaad73dd368ca0b8b0ed56a448073e42ff82066c322f65b54ddb6afb7392de"
+      "url": "LICENCES.txt.53dcc6588e77.gz",
+      "packed_size": 53773,
+      "size": 361581,
+      "sha256": "53dcc6588e7776bba6c3e7cefc2f3cee054e0888dc2b97aabed193b337b5b900"
     }
   ]
 }
