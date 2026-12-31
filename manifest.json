@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.b530a41b3207.gz",
-    "packed_size": 3849818,
+    "url": "TheSleepingGodLauncher.exe.51d8f6233f0d.gz",
+    "packed_size": 3849819,
     "size": 8237056,
-    "sha256": "b530a41b32070bc762e25b974848276ebc301914e4ba011cd8ab64a4c64a211e"
+    "sha256": "51d8f6233f0d6a345782275260876a11590f1344eb9f8b3926b31e3243c074f5"
   },
-  "version": "0.29.0",
+  "version": "0.30.0",
   "notes": [
-    "New sounds and new music, chosen one by one"
+    "New looks for the attacks of every character, and a fairer balance alone and together"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.6c5e1c64e90d.gz",
-      "packed_size": 69716596,
-      "size": 72205872,
-      "sha256": "6c5e1c64e90da4e553201ab632d475685865a5d553a63a939d5f0bf926be218d"
+      "url": "TheSleepingGod.pck.b31690ae0b9f.gz",
+      "packed_size": 69727633,
+      "size": 72217152,
+      "sha256": "b31690ae0b9f023dfe596aa096716b5ac8a99d75295feed4a993cff493c71df6"
     },
     {
       "name": "invite_link.dll",
