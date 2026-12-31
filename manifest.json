@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.baa07fa73498.gz",
-    "packed_size": 3849816,
+    "url": "TheSleepingGodLauncher.exe.ab4839199dce.gz",
+    "packed_size": 3849818,
     "size": 8237056,
-    "sha256": "baa07fa734989bee8ab5b3188baddc1c426aefcbef814c598d3bb07b6968bebf"
+    "sha256": "ab4839199dce5a3b09c560ca3c801311e552c0ab454cc8266de645285ce68379"
   },
-  "version": "0.25.2",
+  "version": "0.26.0",
   "notes": [
-    "New hands for all twelve"
+    "First lessons for new players, far less video memory, the Spine Eater pays only once"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.1beb4eee363d.gz",
-      "packed_size": 61441133,
-      "size": 63038684,
-      "sha256": "1beb4eee363dca3853f8506d3a627fb3cf257e20463fd674fdaae12650979087"
+      "url": "TheSleepingGod.pck.481c7e89fb04.gz",
+      "packed_size": 54876953,
+      "size": 56459972,
+      "sha256": "481c7e89fb045b88b8343db672efe8d02a72eb1b17427212e1a5791fd261bad4"
     },
     {
       "name": "invite_link.dll",
