@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.2144763f9cef.gz",
-    "packed_size": 3849815,
+    "url": "TheSleepingGodLauncher.exe.b530a41b3207.gz",
+    "packed_size": 3849818,
     "size": 8237056,
-    "sha256": "2144763f9cef1577ad3050b86419745cfe11ac57316ec326986eb0b6ef33867f"
+    "sha256": "b530a41b32070bc762e25b974848276ebc301914e4ba011cd8ab64a4c64a211e"
   },
-  "version": "0.28.0",
+  "version": "0.29.0",
   "notes": [
-    "Everything throws a real shadow, the rooms have deeper light, nothing glares at the Tithe and the bosses"
+    "New sounds and new music, chosen one by one"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.e5a6f9870232.gz",
-      "packed_size": 66144982,
-      "size": 67854396,
-      "sha256": "e5a6f98702325cc0f4d7ef1fc3a31490496c985254a29f07bfe9239c234fa2b4"
+      "url": "TheSleepingGod.pck.6c5e1c64e90d.gz",
+      "packed_size": 69716596,
+      "size": 72205872,
+      "sha256": "6c5e1c64e90da4e553201ab632d475685865a5d553a63a939d5f0bf926be218d"
     },
     {
       "name": "invite_link.dll",
@@ -37,10 +37,10 @@
     },
     {
       "name": "LICENCES.txt",
-      "url": "LICENCES.txt.53dcc6588e77.gz",
-      "packed_size": 53773,
-      "size": 361581,
-      "sha256": "53dcc6588e7776bba6c3e7cefc2f3cee054e0888dc2b97aabed193b337b5b900"
+      "url": "LICENCES.txt.0b479017f32e.gz",
+      "packed_size": 54243,
+      "size": 363182,
+      "sha256": "0b479017f32ea773fe341b0eaff4bd1afa0836daa88250ca8bce4cd4e581f5cb"
     }
   ]
 }
