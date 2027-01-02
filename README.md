@@ -1,6 +1,6 @@
-# The Sleeping God
+# No God Sleeps Forever
 
-*Working title.* A fast top-down dark fantasy horde game, early in development. The world is the body of a sleeping god: everything you take hurts it, and it answers.
+A fast top-down dark fantasy horde game, early in development. The world is the body of a sleeping god: everything you take hurts it, and it answers.
 
 ## Download for Windows
 
