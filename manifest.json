@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.2bcbb2a4a11f.gz",
-    "packed_size": 3849820,
+    "url": "TheSleepingGodLauncher.exe.dc0d0ccdf74e.gz",
+    "packed_size": 3849816,
     "size": 8237056,
-    "sha256": "2bcbb2a4a11f7442502c2eb6fa906ff84d0890e22a84204407f1d634bb67c707"
+    "sha256": "dc0d0ccdf74e4abf6a944faf9315a99c8a0151c51d821ad9265d332d2650587e"
   },
-  "version": "0.31.0",
+  "version": "0.32.0",
   "notes": [
-    "Drink too much ichor and become the god your friends must kill. New music, new death sounds, clearer settings with larger text and softer flashes"
+    "The Spine Eater is long now. Its body follows it out of the floor"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.ef521ed5f005.gz",
-      "packed_size": 78932021,
-      "size": 81728396,
-      "sha256": "ef521ed5f005dbac5118b935418d2284e2bdbece074684c45453eecd5fa78731"
+      "url": "TheSleepingGod.pck.f3b684bdd6a0.gz",
+      "packed_size": 90569650,
+      "size": 93380524,
+      "sha256": "f3b684bdd6a0fc1d08952ffe58895aa206d1b484aba4883fb9889629289d3d76"
     },
     {
       "name": "invite_link.dll",
