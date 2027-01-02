@@ -1,16 +1,16 @@
 {
   "format": 1,
   "launcher": {
-    "version": 4,
+    "version": 5,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.94c56249883f.gz",
-    "packed_size": 3849819,
-    "size": 8237056,
-    "sha256": "94c56249883fd7879c41cac3639c6d523d54b226f4476210a8ad93e224d69515"
+    "url": "TheSleepingGodLauncher.exe.51f6b4e89321.gz",
+    "packed_size": 3885591,
+    "size": 8273408,
+    "sha256": "51f6b4e89321fac36fb899904ed7cc9219f165a360244b281b9e982b8446556f"
   },
-  "version": "0.33.0",
+  "version": "0.34.0",
   "notes": [
-    "Spend your marrow on scars right on the page Your eternal reward"
+    "The game has its name: No God Sleeps Forever"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.05099449f603.gz",
-      "packed_size": 90571745,
-      "size": 93383516,
-      "sha256": "05099449f6033ed042d95a6c9fef8a59168bf878ee98df8b048d4324eefda074"
+      "url": "TheSleepingGod.pck.4a87c002b7be.gz",
+      "packed_size": 90571796,
+      "size": 93383660,
+      "sha256": "4a87c002b7befb4a0cceac6b2077a5adda6c1ef4b68baddd3e01327cb85909c3"
     },
     {
       "name": "invite_link.dll",
@@ -37,10 +37,10 @@
     },
     {
       "name": "LICENCES.txt",
-      "url": "LICENCES.txt.0b479017f32e.gz",
-      "packed_size": 54243,
-      "size": 363182,
-      "sha256": "0b479017f32ea773fe341b0eaff4bd1afa0836daa88250ca8bce4cd4e581f5cb"
+      "url": "LICENCES.txt.4dd183751a52.gz",
+      "packed_size": 54249,
+      "size": 363187,
+      "sha256": "4dd183751a52f9e6904c30bf041dcb132899224c33e597e2eac468141632f54e"
     }
   ]
 }
