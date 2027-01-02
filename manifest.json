@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.96a8bd24b3fb.gz",
-    "packed_size": 3849818,
+    "url": "TheSleepingGodLauncher.exe.94c56249883f.gz",
+    "packed_size": 3849819,
     "size": 8237056,
-    "sha256": "96a8bd24b3fb92863c91d97346a0b49528e34878604e8e8756771cd90f24c1a9"
+    "sha256": "94c56249883fd7879c41cac3639c6d523d54b226f4476210a8ad93e224d69515"
   },
-  "version": "0.32.1",
+  "version": "0.33.0",
   "notes": [
-    "Mend a room while you walk"
+    "Spend your marrow on scars right on the page Your eternal reward"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.1db6d0f4dc91.gz",
-      "packed_size": 90569660,
-      "size": 93380524,
-      "sha256": "1db6d0f4dc9102fed1958bca3ce74848e14a0f16fb75ec42492b998eb1201b23"
+      "url": "TheSleepingGod.pck.05099449f603.gz",
+      "packed_size": 90571745,
+      "size": 93383516,
+      "sha256": "05099449f6033ed042d95a6c9fef8a59168bf878ee98df8b048d4324eefda074"
     },
     {
       "name": "invite_link.dll",
