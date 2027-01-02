@@ -3,14 +3,14 @@
   "launcher": {
     "version": 4,
     "name": "TheSleepingGodLauncher.exe",
-    "url": "TheSleepingGodLauncher.exe.51d8f6233f0d.gz",
-    "packed_size": 3849819,
+    "url": "TheSleepingGodLauncher.exe.2bcbb2a4a11f.gz",
+    "packed_size": 3849820,
     "size": 8237056,
-    "sha256": "51d8f6233f0d6a345782275260876a11590f1344eb9f8b3926b31e3243c074f5"
+    "sha256": "2bcbb2a4a11f7442502c2eb6fa906ff84d0890e22a84204407f1d634bb67c707"
   },
-  "version": "0.30.0",
+  "version": "0.31.0",
   "notes": [
-    "New looks for the attacks of every character, and a fairer balance alone and together"
+    "Drink too much ichor and become the god your friends must kill. New music, new death sounds, clearer settings with larger text and softer flashes"
   ],
   "run": "TheSleepingGod.exe",
   "files": [
@@ -23,10 +23,10 @@
     },
     {
       "name": "TheSleepingGod.pck",
-      "url": "TheSleepingGod.pck.b31690ae0b9f.gz",
-      "packed_size": 69727633,
-      "size": 72217152,
-      "sha256": "b31690ae0b9f023dfe596aa096716b5ac8a99d75295feed4a993cff493c71df6"
+      "url": "TheSleepingGod.pck.ef521ed5f005.gz",
+      "packed_size": 78932021,
+      "size": 81728396,
+      "sha256": "ef521ed5f005dbac5118b935418d2284e2bdbece074684c45453eecd5fa78731"
     },
     {
       "name": "invite_link.dll",
